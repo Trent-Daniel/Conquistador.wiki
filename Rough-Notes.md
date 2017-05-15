@@ -1,9 +1,9 @@
 Welcome to the Conquistador wiki!
 # User Abilities
 1. What do we want the user to be able to do with his or her country?
-- How does a user conquer and defend a territory?
-- How does a user manipulate the resources of a territory?
-- Do we want users to be able to manipulate other territories with spies, propaganda, etc.?
+     - How does a user conquer and defend a territory?
+     - How does a user manipulate the resources of a territory?
+     - Do we want users to be able to manipulate other territories with spies, propaganda, etc.?
 # User Interactions
 1. Do we want this to be a single player game with AI opponents or an MMO?
      - If it is an MMO, do we want it to be based on a fixed map, with games generated in lobbies, or have an open map concept like in many CIV games where we can expand the number of territories with new servers as user base grows?

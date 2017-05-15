@@ -7,6 +7,7 @@ Welcome to the Conquistador wiki!
 # User Interactions
 1. Do we want this to be a single player game with AI opponents or an MMO?
      - If it is an MMO, do we want it to be based on a fixed map, with games generated in lobbies, or have an open map concept like in many CIV games where we can expand the number of territories with new servers as user base grows?
+2. How large a role do we want chance to have in this game?
 # Graphics
 1. Do we want a simple map like RISK or a more complicated 3D map?
 2. Do we want a realistic map or fictional one?

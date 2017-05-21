@@ -5,6 +5,9 @@ Welcome to the Conquistador wiki!
      - How does a user manipulate the resources of a territory?
      - Do we want users to be able to manipulate other territories with spies, propaganda, etc.?
 2. Are there any cards/abilities that players can draw?
+3. How does the user attack?
+     - When can they attack?
+     - Does popular opinion determine ability to attack? Power of the people vs. power of government out of ten. If gov. power is greater, more ability to attack; if people power if greater, more production?
 # User Interactions
 1. Do we want this to be a single player game with AI opponents or an MMO?
      - If it is an MMO, do we want it to be based on a fixed map, with games generated in lobbies, or have an open map concept like in many CIV games where we can expand the number of territories with new servers as user base grows?
